@@ -124,6 +124,22 @@ fun LoginScreen(
                             .padding(end = 8.dp) // Añade espacio entre el texto y el borde
                     )
 
+                    //mensaje error
+
+                    if(state.error != null ){
+                       Spacer(Modifier.height(8.dp))
+                        Text(
+                            text = state.error?: "",
+                            color = MaterialTheme.colorScheme.primary,
+                            fontWeight = FontWeight.Bold
+                        )//fin text
+                    }//fin state
+
+                    //agregar espacio entre la imágen y el botón
+                    Spacer(modifier = Modifier.height(66.dp))
+
+
+
                     // Texto dos con estilo atractivo y color amigable
                     Text(
                         "Texto dos",
